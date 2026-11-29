@@ -85,7 +85,8 @@
   },
   "Compositor": {
     "files": [
-      "Compositor/CompositorApp.swift"
+      "Compositor/CompositorApp.swift",
+      "Compositor/IO/MCPConnect.swift"
     ],
     "reason": "Product or installed font name, preserved verbatim."
   },
@@ -1270,5 +1271,371 @@
       "Compositor/UI/NativeLayerList.swift"
     ],
     "reason": "Test hook diagnostic passed to rowDragEndForTesting; never displayed."
+  },
+  "Compositor is handling another request. Try again when it finishes.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Invalid request.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Compositor is disconnected from Claude. Connect it again in Compositor's Settings.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "The MCP request expired. Send it again.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Close the current dialog and try the MCP request again.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "MCP control is off. Enable Allow MCP control in Compositor → Settings → General.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Attach a .comp project to open.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Compositor couldn’t open the project.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Project tab was not found.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "No project has that ID. Call list_projects for the open ones.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "That project isn't the active tab. Call select_project before editing.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Attach a file to import.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "No layer was imported into this tab.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Use save_project_copy to write an untitled project.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "The project wasn’t saved.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "The document has reached its layer limit.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Use pixel or group for kind.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Provide non-empty text and a canvas with room for a layer.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Font name is too long.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Compositor couldn’t create the text layer.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Use rectangle or ellipse for kind.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "The shape is too large.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Compositor couldn’t create the shape layer.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "That editor command is unavailable. Call list_commands to get the current IDs.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Layer was not found.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Delete groups and live mask sources in the editor to review their dependent layers.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Use up or down for direction.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Unknown adjustment. See adjustment_kinds in get_project.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Select an adjustment layer and provide a settings object.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Invalid settings for this adjustment.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "The rectangle must overlap the canvas and have positive dimensions.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Use all, none, or rectangle for mode.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Select a pixel layer first.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Select a paintable layer or mask and provide between 1 and 256 brush points.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Brush settings are out of range or a point is too far outside the canvas.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "There is nothing to undo.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "There is nothing to redo.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Select a GIF layer and supply a valid one-based frame number.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Select a GIF layer first.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "The delay must be between 20 and 655350 milliseconds.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Unknown Compositor operation.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Finish the current editor operation and make sure a project is open.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Opacity must be between 0 and 1.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Blend mode must be listed in get_project and applies to non-group layers.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Use the editor to transform groups, adjustment layers, or layers with independently placed masks.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Invalid layer transform.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Invalid %@.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Invalid canvas %@.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Use #RRGGBB for color.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Layer name must contain between 1 and 1024 bytes.": {
+    "files": [
+      "Compositor/IO/EditorAutomation.swift"
+    ],
+    "reason": "MCP tool response returned to the AI client; not interface text."
+  },
+  "Contents/MacOS/compositor-mcp": {
+    "files": [
+      "Compositor/IO/MCPConnect.swift"
+    ],
+    "reason": "Protocol path, config template, bundle field or generated helper script; not interface text."
+  },
+  "Library/Application Support/Claude": {
+    "files": [
+      "Compositor/IO/MCPConnect.swift"
+    ],
+    "reason": "Protocol path, config template, bundle field or generated helper script; not interface text."
+  },
+  "%@\ncommand = %@\nstartup_timeout_sec = 30\ntool_timeout_sec = 300\n": {
+    "files": [
+      "Compositor/IO/MCPConnect.swift"
+    ],
+    "reason": "Protocol path, config template, bundle field or generated helper script; not interface text."
+  },
+  "CFBundleShortVersionString": {
+    "files": [
+      "Compositor/IO/MCPConnect.swift"
+    ],
+    "reason": "Protocol path, config template, bundle field or generated helper script; not interface text."
+  },
+  "Compositor.mcpb": {
+    "files": [
+      "Compositor/IO/MCPConnect.swift"
+    ],
+    "reason": "Protocol path, config template, bundle field or generated helper script; not interface text."
+  },
+  "\"\"\n        #!/bin/sh\n        # Starts the companion of the Compositor that's running, else the one in Applications, else the one this was\n        # made with, else any Compositor this Mac has: an old copy left elsewhere mustn't win over the one in use.\n        helper() { echo \"$1/Contents/MacOS/compositor-mcp\"; }\n        running=$(/bin/ps -axo comm= | /usr/bin/grep '/Contents/MacOS/Compositor$' | /usr/bin/head -n 1)\n        app=\n        [ -n \"$running\" ] && app=$(helper \"${running%/Contents/MacOS/Compositor}\")\n        [ -x \"$app\" ] || app=$(helper /Applications/Compositor.app)\n        [ -x \"$app\" ] || app=%@\n        if [ ! -x \"$app\" ]; then\n          found=$(/usr/bin/mdfind 'kMDItemCFBundleIdentifier == \"com.wonderassembly.compositor\"' | /usr/bin/head -n 1)\n          [ -n \"$found\" ] && app=$(helper \"$found\")\n        fi\n        exec \"$app\"\n\n        \"\"": {
+    "files": [
+      "Compositor/IO/MCPConnect.swift"
+    ],
+    "reason": "Protocol path, config template, bundle field or generated helper script; not interface text."
+  },
+  "ChatGPT": {
+    "files": [
+      "Compositor/UI/CompositorSettingsView.swift"
+    ],
+    "reason": "Product name or a shell command shown verbatim."
+  },
+  "Claude": {
+    "files": [
+      "Compositor/UI/CompositorSettingsView.swift"
+    ],
+    "reason": "Product name or a shell command shown verbatim."
+  },
+  "Claude Code": {
+    "files": [
+      "Compositor/UI/CompositorSettingsView.swift"
+    ],
+    "reason": "Product name or a shell command shown verbatim."
+  },
+  "claude mcp add --scope user compositor -- '%@'": {
+    "files": [
+      "Compositor/UI/CompositorSettingsView.swift"
+    ],
+    "reason": "Product name or a shell command shown verbatim."
+  },
+  "MOV": {
+    "files": [
+      "Compositor/UI/NativeLayerList.swift"
+    ],
+    "reason": "Format tag shown as-is."
   }
 }
