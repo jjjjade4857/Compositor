@@ -1,6 +1,6 @@
 # Compositor 简体中文版（非官方）
 
-Mac 上的开源图像编辑器 [Compositor](https://github.com/robbietilton/Compositor) 的社区简体中文构建，基于上游 v1.7.1，MIT 许可，与上游作者无隶属关系。
+Mac 上的开源图像编辑器 [Compositor](https://github.com/robbietilton/Compositor) 的社区简体中文构建，基于上游 v1.8.1，MIT 许可，与上游作者无隶属关系。
 
 [**下载最新版**](https://github.com/jjjjade4857/Compositor/releases/latest) · [反馈问题](https://github.com/jjjjade4857/Compositor/issues) · [使用教程](docs/使用指南/Compositor-中文版-详细使用教程.md) · [维护与构建](README.zh-Hans.md)
 
@@ -47,6 +47,10 @@ Get Compositor from [robbietilton.com/compositor](https://robbietilton.com/compo
 ```sh
 brew install --cask robbietilton-compositor
 ```
+
+## Automation
+
+AI apps that speak MCP, such as ChatGPT, Claude and Claude Code, can work in Compositor: turn on **Allow MCP control** in Settings and connect your app from there. See [docs/mcp.md](docs/mcp.md).
 
 ## Features
 

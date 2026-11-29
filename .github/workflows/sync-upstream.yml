@@ -1,7 +1,8 @@
 name: Review upstream release
 on:
   schedule:
-    - cron: '23 2 * * *'
+    # Weekly, Monday morning in China: a manual port takes a sitting, so daily checks only added noise.
+    - cron: '23 2 * * 1'
   workflow_dispatch:
 permissions:
   contents: write
