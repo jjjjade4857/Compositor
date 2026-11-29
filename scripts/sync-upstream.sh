@@ -11,7 +11,7 @@ record_conflict() {
   gh label create "$port_label" --color FBCA04 \
     --description "Upstream release waiting for a manual Chinese port" >/dev/null 2>&1 || true
   local number
-  number=$(gh issue list --label "$port_label" --state open --limit 50 --json number,title \
+  number=$(gh issue list --state open --limit 100 --json number,title \
     --jq ".[] | select(.title == \"$port_title\") | .number" | head -1 || true)
   if [[ -n "$number" ]]; then
     echo "Merge conflicts for $tag; already tracked in issue #$number."
@@ -26,13 +26,18 @@ record_conflict() {
     "步骤：\`git fetch upstream --tags && scripts/port-upstream.sh $tag\`，按 docs/port-playbook.md 解决后开 PR。" \
     "" \
     "移植合并进 zh-Hans 后，这个 issue 会被每日检查自动关闭。")
-  gh issue create --title "$port_title" --label "$port_label" --body "$body" >/dev/null
-  echo "Merge conflicts for $tag; opened an issue to track the manual port."
+  if gh issue create --title "$port_title" --label "$port_label" --body "$body" >/dev/null 2>&1; then
+    echo "Merge conflicts for $tag; opened an issue to track the manual port."
+  else
+    gh issue create --title "$port_title" --body "$body" >/dev/null
+    echo "Merge conflicts for $tag; opened an issue (label unavailable) to track the manual port."
+  fi
 }
 
 close_port_issues() {
-  gh issue list --label "$port_label" --state open --limit 50 --json number,title \
+  gh issue list --state open --limit 100 --json number,title \
     --jq '.[] | "\(.number) \(.title)"' | while read -r number title; do
+    case "$title" in "Port upstream v"*) ;; *) continue ;; esac
     local candidate
     candidate=$(printf '%s' "$title" | grep -oE 'v[0-9]+\.[0-9]+\.[0-9]+' | head -1 || true)
     [[ -n "$candidate" ]] || continue
