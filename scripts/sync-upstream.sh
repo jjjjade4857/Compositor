@@ -38,7 +38,7 @@ if [[ -n "$existing" ]]; then
   git checkout -b "$branch" FETCH_HEAD
   if ! git merge-base --is-ancestor "$tag" HEAD; then
     if ! git merge --no-edit "$tag"; then
-      conflicts=$(git diff --name-only --diff-filter=U | paste -sd ', ' -)
+      conflicts=$(git diff --name-only --diff-filter=U | tr '\n' ',' | sed 's/,$//; s/,/, /g')
       git merge --abort
       report_conflict "$conflicts"
     fi
@@ -46,7 +46,7 @@ if [[ -n "$existing" ]]; then
 else
   git checkout -b "$branch"
   if ! git merge --no-edit "$tag"; then
-    conflicts=$(git diff --name-only --diff-filter=U | paste -sd ', ' -)
+    conflicts=$(git diff --name-only --diff-filter=U | tr '\n' ',' | sed 's/,$//; s/,/, /g')
     git merge --abort
     report_conflict "$conflicts"
   fi
